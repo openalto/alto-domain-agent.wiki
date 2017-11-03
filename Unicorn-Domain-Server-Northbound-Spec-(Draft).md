@@ -40,7 +40,7 @@ The orchestrator can then send some control operations to the `control-uri` whic
 ### Request Example
 
 ``` http
-POST /updates/ HTTP/1.1
+POST /updates/streams/2718281828459 HTTP/1.1
 Host: alto.example.com
 Accept: text/event-stream,application/json
 Content-Type: application/json
@@ -76,8 +76,8 @@ Content-Type: application/json
 ```
 
 ### Request Schema
-```yaml
----
+
+``` yaml
 "$schema": http://json-schema.org/draft-06/schema#
 properties:
   action:
@@ -175,3 +175,4 @@ Content-Type: application/json
     }
 }
 ```
+
