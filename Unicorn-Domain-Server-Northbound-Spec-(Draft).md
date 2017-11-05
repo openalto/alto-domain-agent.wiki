@@ -53,9 +53,9 @@ Content-Type: application/json
         {
           "flow": {
             "flow-id": 20,
-            "dstIP": "192.168.1.100",
-            "srcIP": "192.168.2.100",
-            "dstPort": 54321,
+            "dst-ip": "192.168.1.100",
+            "src-ip": "192.168.2.100",
+            "dst-port": 54321,
             "protocol": "tcp"
           },
           "ingress-point": ""
@@ -63,10 +63,10 @@ Content-Type: application/json
         {
           "flow": {
            "flow-id": 10,
-            "dstIP": "192.168.2.101",
-            "srcIP": "192.168.3.101",
-            "srcPort": 1234,
-            "dstPort": 8080,
+            "dst-ip": "192.168.2.101",
+            "src-ip": "192.168.3.101",
+            "src-port": 1234,
+            "dst-port": 8080,
             "protocol": "tcp"
           },
           "ingress-point": "172.17.0.2"
