@@ -176,3 +176,34 @@ Content-Type: application/json
 }
 ```
 
+## Path Setup API
+
+### Request Example
+
+``` http
+POST /deploys HTTP/1.1
+Host: alto.example.com
+Accept: text/event-stream,application/json
+Content-Type: application/json
+
+{
+    "src": "10.0.1.101",
+    "dst": "10.0.1.101"
+}
+```
+
+### Response Example
+
+``` http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "path": [
+        "10.0.1.101|openflow:6:3|openflow:5:3|openflow:1:1|openflow:2:1|openflow:3:1|10.0.1.201",
+        "10.0.1.201|openflow:3:3|openflow:2:3|openflow:1:2|openflow:5:1|openflow:6:1|10.0.1.101"
+    ],
+    'error-code': 'OK'
+}
+```
+
